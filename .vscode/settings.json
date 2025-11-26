@@ -1,0 +1,12 @@
+{
+    "liveServer.settings.port": 5502,
+    "editor.formatOnSave": true,
+    "files.autoSave": "off",
+    "workbench.colorTheme": "Default Dark Modern",
+    "editor.columnSelection": true,
+    "editor.defaultColorDecorators": "always",
+    "workbench.preferredHighContrastLightColorTheme": "Visual Studio Dark",
+    "workbench.preferredLightColorTheme": "Default Light Modern",
+    "workbench.sideBar.location": "left",
+    "workbench.preferredHighContrastColorTheme": "Default High Contrast"
+}
